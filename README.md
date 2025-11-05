@@ -100,10 +100,7 @@ Predicted Insurance Cost ≈ $32,000
 
 ---
 
-## 🤝 Contributors
-- **Your Name**  
-  *B.Tech (AI & ML) – Final Year Student*  
-  *Email: your.email@example.com*
+## 🤝 Author-- Harshita Sharma
 
 ---
 
